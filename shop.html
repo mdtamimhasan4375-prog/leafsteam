@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop Teas · Leaf &amp; Steam</title><meta name="description" content="Browse 18 loose-leaf teas by type, mood, caffeine and price.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍃</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body data-page="shop"><div id="site-header"></div><main>
+<section class="section"><div class="wrap"><p class="eyebrow">The tea shelf</p><h1 style="font-size:3.2rem">Shop loose-leaf tea</h1>
+<p class="lead">Every pouch is blended and packed this week, stamped with its pack date. Filter by type, mood or caffeine — or search a tasting note like “muscatel”.</p>
+<div class="chips" id="typeChips"></div>
+<div class="toolbar"><div><label>Search</label><input id="q" placeholder="Name, origin or tasting note…"></div>
+<div><label>Mood</label><select id="mood"><option>All</option><option>Calm</option><option>Focus</option><option>Bright</option><option>Cosy</option></select></div>
+<div><label>Caffeine</label><select id="caf"><option>All</option><option>High</option><option>Medium</option><option>Low</option><option>None</option></select></div>
+<div><label>Sort</label><select id="sort"><option value="popular">Most popular</option><option value="rating">Highest rated</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option></select></div>
+<div><label>Max price / 100 g: <span id="priceOut"></span></label><input type="range" id="maxprice" min="10" max="25" step="0.5" value="25"></div></div>
+<p class="muted" id="count" style="margin-top:14px"></p>
+<div class="grid3" id="grid" style="margin-top:10px"></div></div></section></main><div id="site-footer"></div><script src="app.js"></script></body></html>

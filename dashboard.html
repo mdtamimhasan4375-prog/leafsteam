@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Account · Leaf &amp; Steam</title><meta name="description" content="Your Leaf & Steam orders, Tea Club box, favourites and profile.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍃</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body data-page="dashboard"><div id="site-header"></div><main>
+<section class="section"><div class="wrap"><p class="eyebrow">My account</p><h1 style="font-size:3rem">Hello, <span id="dashName"></span> 🍵</h1>
+<div class="grid4" id="dashStats" style="margin:26px 0"></div>
+<h2>Orders</h2><div class="card card-pad" id="ordersBox" style="overflow:auto"></div>
+<h2 style="margin-top:44px">Tea Club</h2><div class="card card-pad" id="subBox"></div>
+<h2 style="margin-top:44px">Favourites</h2><div id="favBox"></div>
+<h2 style="margin-top:44px">Profile</h2><div class="card card-pad" style="max-width:560px"><form id="profileForm">
+<label>Full name</label><input name="name" required><label>Email</label><input name="email" type="email" required>
+<button class="btn" type="submit">Save profile</button> <button class="iconbtn" type="button" id="logoutBtn">Sign out</button></form></div>
+</div></section></main><div id="site-footer"></div><script src="app.js"></script></body></html>
